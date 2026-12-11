@@ -1,7 +1,10 @@
 <div align="center">
 
-# Hi, I'm Nadeem 👋
-### Software Engineer · I build fast, reliable software across mobile, web and backend
+<img src="https://raw.githubusercontent.com/Venomexeno/Venomexeno/main/assets/banner.svg" alt="Nadeem Ibrahim - Software Engineer" width="100%" />
+
+### I build fast, reliable software across mobile, web and backend 👋
+
+<img src="https://raw.githubusercontent.com/Venomexeno/Venomexeno/main/assets/about.svg" alt="about.cs" width="720" />
 
 </div>
 
