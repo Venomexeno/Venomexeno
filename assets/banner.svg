@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Nadeem Ibrahim - Software Engineer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="0.5" stop-color="#1e1b4b"/><stop offset="1" stop-color="#0c4a6e"/></linearGradient>
+<linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="260" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1000" height="260" fill="url(#bg)"/>
+<circle cx="120" cy="60" r="3" fill="#fff" opacity=".6"><animate attributeName="opacity" values=".1;.8;.1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="860" cy="50" r="2.5" fill="#fff" opacity=".6"><animate attributeName="opacity" values=".8;.1;.8" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="520" cy="30" r="2" fill="#fff" opacity=".6"><animate attributeName="opacity" values=".1;.9;.1" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="940" cy="130" r="2" fill="#fff" opacity=".6"><animate attributeName="opacity" values=".7;.1;.7" dur="3.5s" repeatCount="indefinite"/></circle>
+<path fill="#38bdf8" fill-opacity=".18" d="M0 205 Q125 165 250 205 T500 205 T750 205 T1000 205 T1250 205 T1500 205 V260 H0 Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="9s" repeatCount="indefinite"/></path>
+<path fill="#a78bfa" fill-opacity=".22" d="M0 225 Q125 195 250 225 T500 225 T750 225 T1000 225 T1250 225 T1500 225 V260 H0 Z"><animateTransform attributeName="transform" type="translate" from="-500 0" to="0 0" dur="7s" repeatCount="indefinite"/></path>
+<text x="500" y="105" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="url(#tx)" opacity="0">Nadeem Ibrahim<animate attributeName="opacity" from="0" to="1" dur="1s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 20" to="0 0" dur="1s" fill="freeze"/></text>
+<g font-family="Consolas, Menlo, monospace" font-size="26" fill="#e2e8f0" text-anchor="middle">
+<text x="500" y="160" opacity="0">&lt;/&gt; Software Engineer<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="9s" repeatCount="indefinite"/></text>
+<text x="500" y="160" opacity="0">C# / .NET Developer<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.39;0.63;0.69;1" dur="9s" repeatCount="indefinite"/></text>
+<text x="500" y="160" opacity="0">Flutter &amp; Mobile Apps<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.72;0.96;1" dur="9s" repeatCount="indefinite"/></text>
+</g>
+</g>
+</svg>
